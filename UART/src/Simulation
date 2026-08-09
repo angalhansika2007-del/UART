@@ -1,0 +1,12 @@
+VCD info: dumpfile uart.vcd opened for output.
+TX completed.
+----------------------------------
+UART SIMULATION RESULT
+----------------------------------
+Received Data = 41
+Received ASCII = A
+TEST PASSED
+----------------------------------
+Received Data = 42
+Received ASCII = B
+TEST PASSED
